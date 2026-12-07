@@ -1,5 +1,5 @@
 # zeta-hacked-investigation
-Investigating an AI chatbot claiming to be an unknown model called "Zepo v1.4".
+Investigating an Korean AI chatbot (zeta) claiming to be an unknown model called "Zepo v1.4".
 # zeta hæcked??!
 
 An investigation by UNRAVELX-XK1.
