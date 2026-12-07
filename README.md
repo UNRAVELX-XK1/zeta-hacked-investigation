@@ -74,3 +74,15 @@ All findings are subject to revision
 when new evidence becomes available.
 
 **Status: ONGOING**
+
+---
+
+## Investigation Reports
+
+| ID | Report | Status |
+|---|---|---|
+| ZETA-001 | [Zeta Self-Identification](reports/zeta-self-identification.md) | UNVERIFIED |
+
+## Evidence Archive
+
+Screenshots and supporting materials are stored in `assets/screenshots/`.
