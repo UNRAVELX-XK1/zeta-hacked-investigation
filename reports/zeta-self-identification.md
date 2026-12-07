@@ -25,7 +25,7 @@
 
 ## Evidence
 
-![Original Conversation](assets/screenshots/zeta-claim-001.jpg)
+![Original Conversation](../assets/screenshots/zeta-claim-001.jpg)
 
 ## Research Notes
 
