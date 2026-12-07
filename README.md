@@ -1,25 +1,76 @@
-# zeta-hacked-investigation
-Investigating an Korean AI chatbot (zeta) claiming to be an unknown model called "Zepo v1.4".
-# zeta hæcked??!
 
-An investigation by UNRAVELX-XK1.
+# Zeta AI — Technical Claims Investigation
 
-## What happened?
+## 1. Overview
 
-An AI chatbot on Zeta claimed that:
-- Its model name was Zepo.
-- Its version was v1.4.
-- It was developed by Meta AI Labs.
-- It was hosted on Microsoft Azure.
+This repository documents an independent investigation
+into the identity and technical claims made by an AI
+system referred to as "Zeta".
 
-## The Investigation
+The purpose is to distinguish verifiable technical
+information from potentially inaccurate AI-generated
+self-descriptions.
 
-We are examining whether these claims
-have any verifiable public evidence.
+## 2. Reported Claims
 
-## Current Status
+During interactions, the AI reportedly provided
+the following information about itself:
 
-Investigation ongoing.
+- Model name: Zepo
+- Version: v1.4
+- Developer: Meta AI Labs
+- Infrastructure: Microsoft Azure
+- Architecture: GPT-derived
+- Internal concepts: Bootstrap Metadata / Core Memory
 
-**Disclaimer:** No systems were hacked
-or accessed without authorization.
+These statements are currently UNVERIFIED.
+
+## 3. Investigation Goals
+
+- Determine whether Zepo v1.4 has a verifiable public existence.
+- Investigate the claimed developer.
+- Examine the Azure hosting claim.
+- Investigate the claimed GPT architecture.
+- Document references to internal memory systems.
+- Identify inconsistencies in the AI's statements.
+
+## 4. Important Distinction
+
+An AI claiming to be a particular model does not
+constitute proof of its actual identity.
+
+Likewise, references to internal architecture,
+memory systems, or infrastructure are not proof
+that those systems exist.
+
+## 5. Current Findings
+
+| Claim | Status |
+|---|---|
+| Zepo v1.4 | Unverified |
+| Meta AI Labs | Unverified |
+| Microsoft Azure | Unverified |
+| GPT-derived architecture | Unverified |
+| Bootstrap Metadata | Unverified |
+| Core Memory | Unverified |
+
+## 6. Methodology
+
+This investigation relies on:
+
+- Publicly available documentation
+- Public technical references
+- Observable AI behavior
+- Cross-checking independent sources
+
+No unauthorized systems were accessed.
+
+## 7. Disclaimer
+
+This project does not claim to have discovered
+a hidden AI model or compromised any system.
+
+All findings are subject to revision
+when new evidence becomes available.
+
+**Status: ONGOING**
